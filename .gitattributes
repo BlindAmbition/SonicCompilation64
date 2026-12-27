@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bin binary
+*.ico binary
+*.png binary
+builder/third_party/** linguist-vendored
+*.s linguist-language=Assembly

@@ -1,0 +1,21 @@
+# results
+/build/
+/n64/
+*.z64
+*.v64
+*.n64
+*.exe
+__pycache__/
+/host/gen/
+/host/obj/
+/host/s3host
+/host/*.bin
+
+# ROMs, music and pictures that must not be published
+/rom/*
+!/rom/README.md
+/music/*
+!/music/README.md
+/assets/*
+!/assets/README.md
+!/assets/sonicteam.png
