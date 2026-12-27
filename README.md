@@ -4,7 +4,7 @@ This is a source port of the recently released Sonic Compilation 1995 Source cod
 
 Sonic the Hedgehog, Sonic the Hedgehog 2 and Dr. Robotnik's Mean Bean Machine in one ROM for the Nintendo 64, with a more polished looking start sequence and menu screen. and also includes the Spin Dash in Sonic 1.
 
-**There are no ROMs, no music and no logos in this repository.** You need your own copies of the games. The ROM builder turns them into a ROM for the Nintendo 64, on your own PC.
+**There are no ROMs, no music and no logo files in this repository.** You need your own copies of the games. The ROM builder turns them into a ROM for the Nintendo 64, on your own PC.
 
 ## Screenshots
 
